@@ -13,14 +13,6 @@ Most of my work happens in private repositories. Occasionally, I open-source too
 - Software architecture and distributed systems
 - Developer tools and automation
 
-## Open source
-
-I built [OrcaCompass](https://github.com/manomilano/orca-compass) to help Orca choose an agent, model, and reasoning effort for each task based on its complexity and the usage left on each subscription.
-
-[![GitHub stars](https://img.shields.io/github/stars/manomilano/orca-compass?style=flat-square)](https://github.com/manomilano/orca-compass/stargazers)
-[![Total npm downloads](https://img.shields.io/npm/dt/orcacompass?style=flat-square)](https://www.npmjs.com/package/orcacompass)
-[![npm version](https://img.shields.io/npm/v/orcacompass?style=flat-square)](https://www.npmjs.com/package/orcacompass)
-
 ## Beyond the keyboard
 
 Snowboarding, football, photography, and occasionally trying to get better at playing guitar.
