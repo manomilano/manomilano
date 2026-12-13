@@ -4,4 +4,4 @@ I have a habit of getting curious about how something works and accidentally tur
 
 Most of my work happens in private repositories, but I like to open-source tools whenever I think others might find them useful too.
 
-Outside of tech, I’m into snowboarding, football, photography, gaming, and slowly learning to play the guitar.
+Outside of tech, I’m into snowboarding, football, traveling, gaming, and slowly learning to play the guitar.
