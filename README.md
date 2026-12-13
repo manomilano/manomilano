@@ -1,18 +1,7 @@
-# Vittorio Emanuel Deian
+Hi, I’m Emanuel. I’m a software engineer and entrepreneur with a background in cybersecurity, currently co-founder and CTO at Nivra Technologies, where we build privacy-first AI solutions.
 
-I’m a software engineer and entrepreneur with a background in cybersecurity.
+I have a habit of getting curious about how something works and accidentally turning it into a weekend project. I particularly enjoy experimenting with local AI models, figuring out how to make coding agents work better together, and finding new things to run on my home server.
 
-I’m the co-founder and CTO of [Nivra Technologies](https://nivra-tech.com), where we build privacy-first AI tools that help people find and redact sensitive information in documents.
+Most of my work happens in private repositories, but I like to open-source tools whenever I think others might find them useful too.
 
-Most of my work happens in private repositories. Occasionally, I open-source tools I build along the way.
-
-## Interests
-
-- AI agents and how they coordinate
-- Cybersecurity and data privacy
-- Software architecture and distributed systems
-- Developer tools and automation
-
-## Beyond the keyboard
-
-Snowboarding, football, photography, and occasionally trying to get better at playing guitar.
+Outside of tech, I’m into snowboarding, football, photography, gaming, and slowly learning to play the guitar.
